@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: AiBackendDemo
+
+key: ${OPENAI_API_KEY}
+
